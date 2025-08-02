@@ -1,0 +1,665 @@
+body{
+    position: relative;
+}
+.navbar-brand{
+font-family:"Exo 2", serif;
+}
+.icons {
+    position:fixed;
+    right:30px;
+    top:50%;
+    transform:translateY(-50%);
+    z-index:1049; 
+}
+.icons div {
+    font-size:55px ; 
+    color: #4b7f039e; 
+}
+.icons div i:hover {
+    color: #4b7f03e2; 
+    transform: scale(1.1); 
+    transition: 0.3s;
+}
+.carousel-caption{
+    background-color:rgba(54, 93, 2, 0.591);
+    width:50vw;
+    height:30vh;
+    margin: auto;
+
+}
+h1,p{
+    padding-bottom:20px;
+}
+.dropdown:hover .T{
+background: linear-gradient(180deg,rgb(32, 95, 0), #bef6bf);
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+font-size:20px;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.accordion-button {
+    background: linear-gradient(to bottom, #fffaf1, #748c537d); /* Dark coffee to light beige */
+    border: none;
+    font-weight: bold;
+    position: relative;
+    overflow: hidden;
+    transition: 0.3s ease-in-out, transform 0.3s;
+}
+.accordion{
+    padding:20px 0;
+}
+.accordion-button:focus,
+.accordion-button:active {
+    box-shadow: none !important;
+    border: none !important;
+    outline: none !important;
+}
+.card-prn {
+  padding-top: 60px;
+  padding-bottom: 60px;
+  background-color: #f8f9fa;
+}
+.card-img-top {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+.hero-section {
+    background: url(../images\/Breakfast\ توست\ للفطور.jpg) no-repeat center center;
+    background-size: cover;
+    background-attachment: fixed;
+    height:50vh; 
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4); 
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+/* -------------------------------------------------------------------------------- */
+.card {
+    position: relative;
+    overflow: hidden;
+}
+.card1{
+    padding:20px;
+}
+.card::before,
+.card::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(33, 79, 2, 0.4); 
+    transform: scale(0); 
+    transition: transform 0.5s ease-in-out;
+}
+
+.card::before {
+    top: 0;
+    left: 0;
+    transform-origin: top left; 
+}
+
+.card::after {
+    bottom: 0;
+    right: 0;
+    transform-origin: bottom right; 
+}
+
+.card:hover::before,
+.card:hover::after {
+    transform: scale(1); 
+}
+
+/* --------------------------------------------------------------------------------- */
+.card {
+    border: none;
+    border-radius:15px;
+    overflow:hidden;
+    width:20vw;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    padding:0 15px;
+}
+.card:hover {
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.card-img-top {
+    height: 250px;
+    object-fit: cover;
+}
+.card-title2 {
+    font-weight: bold;
+    color:rgb(152, 176, 134);
+}
+
+.card-text {
+    color: #6c757d;
+}
+
+.btn-success{
+margin-left:40px;
+margin-bottom:10px;
+}
+/* -------------------------------------------------------------------------------------- */
+.custom-card {
+    position: relative;
+    width: 100%;
+    height:450px;
+    border-radius:15px;
+    overflow: hidden;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding:20px;
+}
+.background-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    z-index: 1;
+}
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.4));
+    z-index: 2;
+}
+.card-header {
+    position: relative;
+    z-index: 3;
+    padding: 15px;
+    text-align: center;
+}
+.profile-info {
+    position: relative;
+    z-index: 3;
+    display: flex;
+    flex-direction:column; 
+    align-items: flex-start; 
+    padding:10px;
+    gap:15px;
+    margin-bottom:-40px;
+}
+.profile-pic {
+    width: 100px; 
+    height:120px;
+    border-radius:50%;
+    border:2px solid white;
+    object-fit: cover;
+}
+/* ----------------------------------------------------------------------------- */
+.content-box {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    max-width:100%;
+    position: relative;
+    padding-right:200px; 
+    overflow: hidden; 
+    height:50vh;
+    background: linear-gradient(to left, #ffffff,white, #e8f6d47d);
+}
+.image-container {
+    position: absolute;
+    top:-20px;
+    right: -20px;
+    bottom: -20px;
+    width:330px; 
+}
+.styled-image {
+    width: 100%;
+    height:100%;
+    object-fit: cover;
+    transform:skew(-6deg); 
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+/* ============================= */
+
+.card5 {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height:50vh;
+    background: linear-gradient(to right, #ffffff,white, #f8dfdf);
+    overflow: hidden;
+}
+.styled-image3{
+    object-fit: cover;
+    border-radius:10px;
+    transform:skew(-6deg);
+    width:330px; 
+    margin-left:-50px;
+}
+.line-under {
+    height:6px; 
+    border-radius:10px;
+    margin-top:-20px;
+}
+.o{
+    width:50px;
+    background-color: rgb(189, 102, 2);
+}
+.t{
+    width:100px;
+    background-color: #c02c4a;
+}
+.th{
+    width:70px;
+    background-color: #278602;
+}
+.f{
+    width:90px;
+    background-color: #7b0119;
+}
+/* ------------------------------------------------ */
+.social-box {
+    background: white;
+    padding:10px;
+    border-radius:10px;
+    box-shadow: 0px 0px 15px rgba(36, 36, 36, 0.2);
+    transition: transform 0.3s ease-in-out;
+    text-align: center; 
+}
+
+.social-icon {
+    width: 100px;
+    height: 100px;
+    display: block;
+    margin: 0 auto; 
+}
+.btno1:hover{
+background-color:rgb(200, 136, 32);
+}
+.btno2:hover{
+    background-color:rgb(160, 41, 1);
+    }
+.btno3:hover{
+background-color:rgb(22, 147, 5);
+}
+.btno4:hover{
+background-color:rgb(169, 39, 65);
+}
+/* ---------------------------------------------------------------- */
+.footer-section {
+    background: #315225;
+    color: white;
+    padding: 30px 0;
+}
+
+.footer-box {
+    padding: 20px;
+}
+
+.footer-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    box-shadow: 0px 0px 10px rgba(255, 255, 255, 0.5);
+}
+
+.footer-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* الروابط */
+.important-link {
+    text-decoration: none;
+    color: rgb(192, 192, 190);
+    font-weight: bold;
+    transition: color 0.3s ease-in-out;
+    cursor: pointer; 
+}
+
+.important-link:hover {
+    color: rgba(151, 151, 151, 0.748); 
+}
+
+.copyright-text {
+    color: rgb(255, 255, 255);
+    font-size: 15px;
+    font-weight: bold;
+}
+.modal-backdrop{
+    z-index:-1 !important;
+}
+@media (max-width: 576px) {
+  .carousel-custom-height {
+    height:95vh;
+  }
+
+  .carousel-custom-height .carousel-item {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    position: relative;
+  }
+
+  .carousel-custom-height .carousel-item img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    top: 0;
+    left: 0;
+    z-index: 1;
+  }
+
+  .carousel-custom-height .carousel-caption {
+    z-index: 2;
+    color: white;
+    position: relative;
+  }
+  .carousel-item {
+  position: absolute;
+  opacity: 0;
+  transition: opacity 0.5s ease-in-out;
+  position: relative;
+  display: flex;
+  justify-content: center; 
+  align-items: center;     
+  width: 100%;
+  height: 100%;
+}
+
+.carousel-item.active {
+  position: relative;
+  opacity: 1;
+  z-index: 2;
+}
+.carousel-inner {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+.carousel-control-prev,
+.carousel-control-next {
+  z-index: 5;
+}
+.carousel-caption {
+  z-index: 3;
+  text-align: center;
+  background-color: rgba(1, 43, 1, 0.5); 
+  color: #fff;
+  width:100%;
+  position: absolute;
+  left:50%;
+  transform: translateX(-50%);
+}
+.btn-cpt{
+    margin-top:-20px;
+}
+.card1 {
+   min-height:50vh; 
+}
+.card2{
+    min-height:12vh;
+    padding-left:10px;
+    margin-right: 60px;
+    width:100%;
+  
+}
+.joinus-sec{
+    height:200vh;
+}
+.custom-card-container .col-custom-width {
+max-width:90%;
+}
+  .podcast-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .podcast-card .image-container {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .podcast-card .image-container img {
+    width: 100%;
+    height: auto;
+    right:-60px;
+    border-radius: 10px;
+  }
+
+  .podcast-card .text-container {
+    width: 100%;
+  }
+
+  .buttons {
+    justify-content: center;
+  }
+
+  .buttons .btn {
+    flex: 1 1 auto;
+  }
+  .card5,
+  .content-box.podcast-card {
+    flex-direction: column !important;
+    height: auto !important;
+    padding: 0 !important;
+    margin-bottom: 30px;
+    overflow: hidden;
+  }
+
+  .card5 .img-container2,
+  .content-box.podcast-card .image-container {
+    width: 100% !important;
+    margin: 0;
+  }
+
+  .card5 .styled-image3,
+  .content-box.podcast-card .styled-image {
+    width: 100% !important;
+    height: auto !important;
+    transform: none !important;
+    margin: 0 !important;
+    border-radius: 0 !important;
+    object-fit: cover;
+    display: block;
+  }
+
+  .card5 .col-md-4,
+  .card5 .col-md-8,
+  .content-box.podcast-card .col-md-5 {
+    width: 100%;
+    padding: 20px;
+  }
+
+  .card5 {
+    max-height: 80vh;
+  }
+
+  .buttons {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .buttons .btn {
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  /* مسافة بين الكروت والسكشن اللي بعدها */
+  .card5:last-of-type,
+  .podcast-card:last-of-type {
+    margin-bottom:70px;
+  }
+  .joinus-sec {
+    height: auto !important;
+    padding-bottom:20px;
+    margin-bottom: 80px;
+  }
+  .social-icon {
+    width: 100%;
+    max-width: 140px;
+    height: auto;
+  }
+}
+
+.joinus-sec {
+  padding-top: 40px;
+  padding-bottom:20px;
+  margin-bottom:50px;
+  background-color: #ffffff;
+  overflow: hidden;
+}
+
+@media (max-width: 768px) {
+  .joinus-sec {
+    height: auto !important;
+    padding-bottom: 100px;
+    margin-bottom: 80px;
+  }
+  .social-icon {
+    width: 100%;
+    max-width: 140px;
+    height:auto;
+  }
+}
+.card-prn {
+  padding-top: 60px;
+  padding-bottom: 60px;
+  background-color: #f8f9fa;
+}
+
+.card-img-top {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  .card {
+    width: 90% !important;
+  }
+}
+@media (max-width: 768px) {
+  /* تغيير شكل الكارت بحيث الصورة تبقى فوق */
+  .card5,
+  .content-box.podcast-card {
+    flex-direction: column !important;
+    height: auto !important;
+    margin-bottom: 50px;
+    overflow: hidden;
+    display: flex;
+    padding: 0 !important;
+  }
+
+  /* تنسيق الصورة */
+  .card5 .img-container2,
+  .content-box.podcast-card .image-container {
+    width: 100% !important;
+    margin: 0;
+    padding: 0;
+  }
+
+  .card5 .styled-image3,
+  .content-box.podcast-card .styled-image {
+    width: 100% !important;
+    height:180px !important;
+    object-fit: cover;
+    border-radius: 0 !important;
+    margin: 0 !important;
+    display: block;
+  }
+
+  /* النص والتفاصيل */
+  .card5 .col-md-4,
+  .card5 .col-md-8,
+  .content-box.podcast-card .col-md-5 {
+    width: 100% !important;
+    padding: 20px !important;
+  }
+
+  /* الأزرار */
+  .buttons {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .buttons .btn {
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  /* آخر كارت يعمل مسافة تحت */
+  .card5:last-of-type,
+  .podcast-card:last-of-type {
+    margin-bottom: 70px;
+  }
+
+  /* الحماية من التداخل مع السكشن اللي بعده */
+  .joinus-sec {
+    margin-top: 100px !important;
+    padding-bottom: 80px !important;
+    position: relative;
+    z-index: 1;
+    background-color: white;
+  }
+}
+
+/* السكشن الرئيسي بتاع الكروت */
+section.card-prn,
+section[style*="230vh"] {
+  padding-bottom: 100px;
+  margin-bottom: 100px;
+  position: relative;
+  background-color: white;
+  z-index: 2;
+}
+@media (max-width: 768px) {
+  /* نزول الأزرار وتقصيرها */
+  .buttons {
+    max-height: 0;
+    overflow: hidden;
+    margin-top: 0 !important;
+    padding: 0 !important;
+  }
+
+  /* نخلي الكارت ياخد فقط الكلام لحد الأزرار */
+  .card5,
+  .content-box.podcast-card {
+    max-height: none !important;
+  }
+
+  /* ضمان ظهور الكلام بشكل واضح */
+  .card5 .description,
+  .podcast-card .description {
+    overflow: visible;
+    max-height: none;
+  }
+}
+.podc{
+    margin-bottom:100vh;
+}

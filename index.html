@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Bootstrap Project</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Playwrite+IN:wght@100..400&display=swap" rel="stylesheet">
+ <link rel="stylesheet" href="css/style.css"/>
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+</head>
+<body>
+  <main style="height:100vh;">
+<nav class="navbar navbar-expand-sm fixed-top"style="background-color: rgba(41, 86, 1,0.85);padding:0;">
+    <div class="container-fluid">
+        <a class="navbar-brand"style="background-color:rgba(41, 86, 1,0)" href="#">
+            <img src="images/f992fdab-2957-465a-b937-d204fedc9afe.jpg" alt="Avatar Logo" style="width:60px;margin-left:20px;" class="rounded-pill"> 
+            </a>
+        <a class="navbar-brand text-light border-end border-1" href="javascript:void(0)"style="padding-right:5px;background: linear-gradient(180deg,white, #b7e9a4,#154902);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;font-size:25px;">Healthy Food</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+        <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mynavbar">
+        <ul class="navbar-nav me-auto">
+            <li class="nav-item">
+            <a class="nav-link text-light me-3" href="javascript:void(0)">Home</a>
+            </li>
+            <li class="nav-item">
+            <a class="nav-link text-light me-3" href="javascript:void(0)">Link</a>
+            </li>
+            <div class="dropdown">
+                <button type="button" class="btn btn-outline-light dropdown-toggle" data-bs-toggle="dropdown">
+                <span class="T">T</span>rips
+                </button>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Another kinds</a></li>
+                  <li><hr class="dropdown-divider"></li>
+                  <li><a class="dropdown-item" href="#">Cherry</a></li>
+                  <li><a class="dropdown-item" href="#">Orange</a></li>
+                  <li><a class="dropdown-item" href="#">Avocado</a></li>
+                </ul>
+              </div>
+            <li class="nav-item">
+            <a class="nav-link text-light me-3" href="javascript:void(0)">About</a>
+            </li>
+        </ul>
+        <form class="d-flex">
+            <input class="form-control me-2" type="text" placeholder="Search">
+            <button class="btn btn-outline-light mx-2" type="button">Search</button>
+            <!-- Button trigger modal -->
+<button type="button" class="btn btn-outline-light mx-2" data-bs-toggle="modal" data-bs-target="#staticBackdrop">
+   Login
+  </button>
+  
+  <!-- Modal -->
+  <div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header bg-success text-light">
+          <h5 class="modal-title" id="staticBackdropLabel">Login</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+            <form>
+                <div class="mb-3">
+                  <label for="exampleInputEmail1" class="form-label">Email address</label>
+                  <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+                  <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+                </div>
+                <div class="mb-3">
+                  <label for="exampleInputPassword1" class="form-label">Password</label>
+                  <input type="password" class="form-control" id="exampleInputPassword1">
+                </div>
+                <div class="form-check form-switch">
+                    <input class="form-check-input" type="checkbox" id="mySwitch" name="darkmode" value="yes" checked>
+                    <label class="form-check-label" for="mySwitch">Remember Me</label>
+                    </div>
+
+              </form>
+        </div>
+        <div class="modal-footer d-flex justify-content-between">
+            <button type="button" class="btn btn-success">Login</button>
+          <button type="button" class="btn btn-success" data-bs-dismiss="modal">Close</button>
+          
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+    </nav>
+    <div>
+    <div id="demo" class="carousel slide" data-bs-ride="carousel">
+
+    <!-- Indicators/dots -->
+    <div class="carousel-indicators">
+        <button type="button" data-bs-target="#demo" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#demo" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#demo" data-bs-slide-to="2"></button>
+        <button type="button" data-bs-target="#demo" data-bs-slide-to="3"></button>
+    </div>
+    
+    <!-- The slideshow/carousel -->
+    <div class="carousel-inner carousel-custom-height">
+        <div class="carousel-item active">
+        <img src="images/Perfect avocado.jpg" alt="Los Angeles" class="d-block" style="width:100%">
+        <div class="carousel-caption">
+            <h1>Avocado</h1>
+            <p>Learning about the health benefits of avocados was such a great experience!</p>
+            <button class="btn btn-light mx-2 btn-cpt" type="button">Search</button>
+        </div>
+        </div>
+        <div class="carousel-item">
+        <img src="images/Joske Simmelink.jpg" alt="Chicago" class="d-block" style="width:100%">
+        <div class="carousel-caption">
+            <h1>Cherry</h1>
+            <p>thanks to cherries and their magical health perks!</p>
+            <button class="btn btn-light mx-2 btn-cpt" type="button">Search</button>
+        </div> 
+        </div>
+        <div class="carousel-item">
+        <img src="images/wooden-old-box-full-juicy-orange-fruit-stone-table.webp" alt="Chicago" class="d-block" style="width:100%">
+        <div class="carousel-caption">
+            <h1>yusufy</h1>
+            <p>Full of vitamin C and good vibes only,Glowing skin and strong immunity! </p>
+            <button class="btn btn-light mx-2 btn-cpt" type="button">Search</button>
+        </div> 
+        </div>
+        <div class="carousel-item">
+        <img src="images/Ohne Sport_ Diese Lebensmittel straffen den Körper.jpg" alt="New York" class="d-block" style="width:100%">
+        <div class="carousel-caption">
+            <h1>Vegetables</h1>
+            <p>Powered by plants and feeling unstoppable!</p>
+            <button class="btn btn-light mx-2 btn-cpt" type="button">Search</button>
+        </div>  
+        </div>
+    </div>
+    
+    <!-- Left and right controls/icons -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#demo" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#demo" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+    </div>
+    <div class="icons fixed-right">
+                <div><i class="fa-brands fa-square-facebook"></i></div>
+                <div><i class="fa-brands fa-square-whatsapp"></i></div>
+                <div><i class="fa-brands fa-square-twitter"></i></div>
+                <div><i class="fa-brands fa-linkedin"></i></div>
+                <div><i class="fa-brands fa-square-instagram"></i></div>
+    </div>
+</div>
+</main>
+<!-- -------------------------------------------------------------------------------------------------- -->
+<section>
+    <div class="col-md-12">
+        <div class="card1"style="height:30vh; background-color:#1f4d0070;color: white;border-radius:0 0 5px 5px">
+            <div class="card-body">
+                <h2 class="card-title"style="background: linear-gradient(180deg,white, #b7e9a4,#154902);
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;">Thinking of a healthier lifestyle?</h2>
+                <p class="card-text">
+                    We offer the ultimate guide to fresh fruits and vegetables – your daily dose of vitamins, energy, and glow!
+You'll find simple tips, full nutrition plans, delicious facts, and easy recipes to make healthy eating fun and sustainable.
+
+                </p>
+                <a href="#" class="btn btn-light"style="font-size:22px;width:150px;height:50px;color:#1f4d00;">Learn More</a>
+            </div>
+        </div>
+    </div>
+    <hr>
+    <div class="col-md-12">
+        <div class="card2" style="height:20vh; background-color:#1f4d00; color:white;">  <div class="card-body">
+                <h2 class="card-title"style="justify-self:center;padding-top:45px">Popular picks in fruits and veggies</h2>
+                <div class="destinations">
+                    </div>
+            </div>
+        </div>
+    </div>
+    <div class="accordion" id="accordionExample">
+        <div class="accordion-item"style="padding-bottom:-10px;">
+            <h2 class="accordion-header">
+                <button class="accordion-button" type="button"style="background-color:rgba(41, 86, 1,0);background: linear-gradient(180deg,white, #b7e9a4,#154902);
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;font-size:20px;" data-bs-toggle="collapse" data-bs-target="#collapseFruits" aria-expanded="true" aria-controls="collapseFruits">
+                 Benefits of Fruits
+                </button>
+            </h2>
+            <div id="collapseFruits" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    Fruits are packed with essential vitamins and minerals that boost immunity and improve digestion. Examples of healthy fruits include apples, oranges, bananas, and berries, which contain powerful antioxidants.
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed"style="background-color:rgba(41, 86, 1,0);background: linear-gradient(180deg,white, #b7e9a4,#154902);
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;font-size:20px;" type="button" data-bs-toggle="collapse" data-bs-target="#collapseVegetables" aria-expanded="false" aria-controls="collapseVegetables">
+                     Importance of Vegetables
+                </button>
+            </h2>
+            <div id="collapseVegetables" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                Vegetables like broccoli, spinach, and carrots are rich in fiber and vitamins that support heart health and reduce the risk of chronic diseases. Eating a variety of vegetables daily ensures a balanced diet.
+                </div>
+            </div>
+        </div>
+        
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed"style="background: linear-gradient(180deg,white, #b7e9a4,#154902);
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;font-size:20px;" type="button" data-bs-toggle="collapse" data-bs-target="#collapseProteins" aria-expanded="false" aria-controls="collapseProteins">
+                Healthy Protein Sources
+                </button>
+            </h2>
+            <div id="collapseProteins" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                    Protein is essential for muscle building and tissue repair. It can be obtained from healthy sources such as grilled chicken, fish, eggs, and nuts, rather than processed meats that may be harmful to health.
+                </div>
+            </div>
+        </div>
+    </div>
+<hr >
+<div class="shadow bg-body rounded w-100">
+    <div class="col-md-12">
+        <div class="card2" style="height:10vh; background-color:#a4b797c8;color:white;"> 
+             <div class="card-body">
+                <h2 class="card-title"style="justify-self:center;padding-top:12px">Popular picks in fruits and veggies</h2>
+                <div class="destinations">
+                    </div>
+            </div>
+        </div>
+    </div>
+    <div class="container mt-3">
+        <h4>Write And Translate<span class="text-secondary"> press here</span></h4>
+        
+       <a href="#" class="btn btn-success btn-md" data-bs-toggle="tooltip" title="Copied!" onclick="copyText(event)">Copy</a>
+
+<script>
+function copyText(event) {
+    event.preventDefault();
+    alert("تم نسخ النص");
+}
+</script>
+
+
+        <form action="/action_page.php">
+          <div class="mb-3 mt-3"style="padding:20px 0;">
+            <textarea class="form-control c" rows="5" id="comment" name="text"placeholder="translate:"></textarea>
+          </div>
+        </form>
+      </div>
+</div>
+<hr>
+<div class="shadow bg-body rounded w-100">
+    <div class="col-md-12">
+        <div class="card2" style="height:10vh; background-color:#a4b797c8;color:white;"> 
+             <div class="card-body">
+                <h2 class="card-title"style="justify-self:center;padding-top:12px">Popular picks in fruits and veggies</h2>
+                <div class="destinations">
+                    </div>
+            </div>
+        </div>
+    </div>
+    <div class="container mt-3">
+        <h4>Write And Translate<span class="text-secondary"> press here</span></h4>
+        
+       <a href="#" class="btn btn-success btn-md" data-bs-toggle="tooltip" title="Copied!" onclick="copyText(event)">Copy</a>
+
+<script>
+function copyText(event) {
+    event.preventDefault();
+    alert("تم نسخ النص");
+}
+</script>
+
+
+        <form action="/action_page.php">
+          <div class="mb-3 mt-3"style="padding:20px 0;">
+            <textarea class="form-control c" rows="5" id="comment" name="text"placeholder="translate:"></textarea>
+          </div>
+        </form>
+      </div>
+</div>
+<hr>
+<div class="shadow bg-body rounded w-100">
+    <div class="col-md-12">
+        <div class="card2" style="height:10vh; background-color:#a4b797c8;color:white;"> 
+             <div class="card-body">
+                <h2 class="card-title"style="justify-self:center;padding-top:12px">Popular picks in fruits and veggies</h2>
+                <div class="destinations">
+                    </div>
+            </div>
+        </div>
+    </div>
+    <div class="container mt-3">
+        <h4>Write And Translate<span class="text-secondary"> press here</span></h4>
+        
+       <a href="#" class="btn btn-success btn-md" data-bs-toggle="tooltip" title="Copied!" onclick="copyText(event)">Copy</a>
+
+<script>
+function copyText(event) {
+    event.preventDefault();
+    alert("تم نسخ النص");
+}
+</script>
+
+
+        <form action="/action_page.php">
+          <div class="mb-3 mt-3"style="padding:20px 0;">
+            <textarea class="form-control c" rows="5" id="comment" name="text"placeholder="translate:"></textarea>
+          </div>
+        </form>
+      </div>
+</div>
+<hr>
+<div class="shadow bg-body rounded w-100">
+    <div class="hero-section">
+        <div class="hero-overlay"></div>
+    </div>
+    
+    <div class="col-md-12">
+        <div class="card2" style="height:10vh; background-color:#a4b797c8;color:white;"> 
+             <div class="card-body">
+                <h2 class="card-title"style="justify-self:center;padding-top:12px;background: linear-gradient(180deg,white, #b7e9a4,#154902);
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;">POPULAR PICKS IN FRUITS AND VEGGIES</h2>
+                <div class="destinations">
+                    </div>
+            </div>
+        </div>
+    </div>
+</div>
+</section>
+<!-- ----------------------------------------cards-sec---------------------------------------------------- -->
+<section class="card-prn py-5" style="background-color: #f8f9fa;padding-bottom: 80px; margin-bottom: 60px;">
+  <div class="container">
+    <div class="row justify-content-center gy-5">
+
+      <!-- Loop of 8 cards -->
+      <!-- كرري نفس الكارت 8 مرات -->
+      <div class="col-12 col-md-6 col-lg-4  d-flex justify-content-center mb-4">
+        <div class="card shadow-sm" style="width: 18rem;">
+          <img src="../images/bowl-buddha-buckwheat-pumpkin-chicken-fillet-avocado-carrots-black-background-top-view-free-space-your-text_187166-30783.avif" class="card-img-top" alt="...">
+          <div class="card-body">
+            <span class="card-title h3">Protein</span>
+            <button type="button" class="btn btn-success rounded-pill">Success</button>
+            <p class="card-text">This is a protein-focused card with helpful info to guide your healthy choices. Learn how protein supports your energy, repairs body tissues, and fuels your daily life.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4  d-flex justify-content-center mb-4">
+        <div class="card shadow-sm" style="width: 18rem;">
+          <img src="../images/bowl-buddha-buckwheat-pumpkin-chicken-fillet-avocado-carrots-black-background-top-view-free-space-your-text_187166-30783.avif" class="card-img-top" alt="...">
+          <div class="card-body">
+            <span class="card-title h3">Protein</span>
+            <button type="button" class="btn btn-success rounded-pill">Success</button>
+            <p class="card-text">This is a protein-focused card with helpful info to guide your healthy choices. Learn how protein supports your energy, repairs body tissues, and fuels your daily life.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4 d-flex justify-content-center mb-4">
+        <div class="card shadow-sm" style="width: 18rem;">
+          <img src="../images/bowl-buddha-buckwheat-pumpkin-chicken-fillet-avocado-carrots-black-background-top-view-free-space-your-text_187166-30783.avif" class="card-img-top" alt="...">
+          <div class="card-body">
+            <span class="card-title h3">Protein</span>
+            <button type="button" class="btn btn-success rounded-pill">Success</button>
+            <p class="card-text">This is a protein-focused card with helpful info to guide your healthy choices. Learn how protein supports your energy, repairs body tissues, and fuels your daily life.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4 d-flex justify-content-center mb-4">
+        <div class="card shadow-sm" style="width: 18rem;">
+          <img src="../images/bowl-buddha-buckwheat-pumpkin-chicken-fillet-avocado-carrots-black-background-top-view-free-space-your-text_187166-30783.avif" class="card-img-top" alt="...">
+          <div class="card-body">
+            <span class="card-title h3">Protein</span>
+            <button type="button" class="btn btn-success rounded-pill">Success</button>
+            <p class="card-text">This is a protein-focused card with helpful info to guide your healthy choices. Learn how protein supports your energy, repairs body tissues, and fuels your daily life.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4 d-flex justify-content-center mb-4">
+        <div class="card shadow-sm" style="width: 18rem;">
+          <img src="../images/bowl-buddha-buckwheat-pumpkin-chicken-fillet-avocado-carrots-black-background-top-view-free-space-your-text_187166-30783.avif" class="card-img-top" alt="...">
+          <div class="card-body">
+            <span class="card-title h3">Protein</span>
+            <button type="button" class="btn btn-success rounded-pill">Success</button>
+            <p class="card-text">This is a protein-focused card with helpful info to guide your healthy choices. Learn how protein supports your energy, repairs body tissues, and fuels your daily life.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4 d-flex justify-content-center mb-4">
+        <div class="card shadow-sm" style="width: 18rem;">
+          <img src="../images/bowl-buddha-buckwheat-pumpkin-chicken-fillet-avocado-carrots-black-background-top-view-free-space-your-text_187166-30783.avif" class="card-img-top" alt="...">
+          <div class="card-body">
+            <span class="card-title h3">Protein</span>
+            <button type="button" class="btn btn-success rounded-pill">Success</button>
+            <p class="card-text">This is a protein-focused card with helpful info to guide your healthy choices. Learn how protein supports your energy, repairs body tissues, and fuels your daily life.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4 d-flex justify-content-center mb-4">
+        <div class="card shadow-sm" style="width: 18rem;">
+          <img src="../images/bowl-buddha-buckwheat-pumpkin-chicken-fillet-avocado-carrots-black-background-top-view-free-space-your-text_187166-30783.avif" class="card-img-top" alt="...">
+          <div class="card-body">
+            <span class="card-title h3">Protein</span>
+            <button type="button" class="btn btn-success rounded-pill">Success</button>
+            <p class="card-text">This is a protein-focused card with helpful info to guide your healthy choices. Learn how protein supports your energy, repairs body tissues, and fuels your daily life.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4 d-flex justify-content-center mb-4">
+        <div class="card shadow-sm" style="width: 18rem;">
+          <img src="../images/bowl-buddha-buckwheat-pumpkin-chicken-fillet-avocado-carrots-black-background-top-view-free-space-your-text_187166-30783.avif" class="card-img-top" alt="...">
+          <div class="card-body">
+            <span class="card-title h3">Protein</span>
+            <button type="button" class="btn btn-success rounded-pill">Success</button>
+            <p class="card-text">This is a protein-focused card with helpful info to guide your healthy choices. Learn how protein supports your energy, repairs body tissues, and fuels your daily life.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- --------------------------------------------------image hero------------------------------------- -->
+<section>
+    <div class="hero-section">
+        <div class="hero-overlay"></div>
+    </div>
+        <hr>
+        <div class="col-md-12 rounded">
+            <div class="card2" style="height:13vh; background-color:#a4b797c8;color:white;"> 
+                 <div class="card-body">
+                    <h2 class="card-title h1"style="justify-self:center;padding-top:30px;background: linear-gradient(180deg,white, #b7e9a4,#154902);
+                    -webkit-background-clip: text;
+                    -webkit-text-fill-color: transparent;">THANKS FOR</h2>
+                    <div class="destinations">
+                        </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- ----------------------------------------------------- -->
+<section>
+    <div class="container my-5">
+        <div class="row justify-content-center g-4">
+            <!-- بطاقة 1 -->
+            <div class="col-md-4">
+                <div class="custom-card">
+                    <!-- صورة الخلفية -->
+                    <div class="background-img" style="background-image: url('images/DALL·E\ 2024-11-13\ 22.47.24\ -\ Formal\ portrait\ of\ a\ young\ man\ with\ a\ clean\,\ professional\ look\,\ wearing\ a\ well-fitted\ suit\ and\ tie.\ The\ background\ is\ plain\ white\,\ creating\ a\ minimali.webp');"></div>
+            
+                    <!-- الأوفرلاي بتدرج شفاف -->
+                    <div class="overlay"></div>
+            
+                    <!-- المحتوى العلوي -->
+                    <div class="card-header">
+                        <h5>All thanks and appreciation</h5>
+                        <p><i class="fa fa-calendar"></i> October 15, 2020</p>
+                    </div>
+            
+                    <!-- صورة البروفايل والمعلومات -->
+                    <div class="profile-info">
+                        <img src="images/DALL·E 2024-11-13 22.47.24 - Formal portrait of a young man with a clean, professional look, wearing a well-fitted suit and tie. The background is plain white, creating a minimali.webp" class="profile-pic">
+                        <div class="text-info text-light">
+                            <h6>Eng. Mohammed Ismail</h6>
+                            <p>Director of UI/UX</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- بطاقة 2 -->
+            <div class="col-md-4">
+                <div class="custom-card">
+                    <!-- صورة الخلفية -->
+                    <div class="background-img" style="background-image: url('images/DALL·E\ 2024-11-13\ 22.47.24\ -\ Formal\ portrait\ of\ a\ young\ man\ with\ a\ clean\,\ professional\ look\,\ wearing\ a\ well-fitted\ suit\ and\ tie.\ The\ background\ is\ plain\ white\,\ creating\ a\ minimali.webp');"></div>
+            
+                    <!-- الأوفرلاي بتدرج شفاف -->
+                    <div class="overlay"></div>
+            
+                    <!-- المحتوى العلوي -->
+                    <div class="card-header">
+                        <h5>All thanks and appreciation</h5>
+                        <p><i class="fa fa-calendar"></i> October 15, 2020</p>
+                    </div>
+            
+                    <!-- صورة البروفايل والمعلومات -->
+                    <div class="profile-info">
+                        <img src="images/DALL·E 2024-11-13 22.47.24 - Formal portrait of a young man with a clean, professional look, wearing a well-fitted suit and tie. The background is plain white, creating a minimali.webp" class="profile-pic">
+                        <div class="text-info text-light">
+                            <h6>Eng. Ahmed kamel</h6>
+                            <p>Director of Frontend Developer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- بطاقة 3 -->
+            <div class="col-md-4">
+                <div class="custom-card">
+                    <!-- صورة الخلفية -->
+                    <div class="background-img" style="background-image: url('images/DALL·E\ 2024-11-13\ 22.47.24\ -\ Formal\ portrait\ of\ a\ young\ man\ with\ a\ clean\,\ professional\ look\,\ wearing\ a\ well-fitted\ suit\ and\ tie.\ The\ background\ is\ plain\ white\,\ creating\ a\ minimali.webp');"></div>
+            
+                    <!-- الأوفرلاي بتدرج شفاف -->
+                    <div class="overlay"></div>
+            
+                    <!-- المحتوى العلوي -->
+                    <div class="card-header">
+                        <h5>All thanks and appreciation</h5>
+                        <p><i class="fa fa-calendar"></i> October 15, 2020</p>
+                    </div>
+            
+                    <!-- صورة البروفايل والمعلومات -->
+                    <div class="profile-info">
+                        <img src="images/DALL·E 2024-11-13 22.47.24 - Formal portrait of a young man with a clean, professional look, wearing a well-fitted suit and tie. The background is plain white, creating a minimali.webp" class="profile-pic">
+                        <div class="text-info text-light">
+                            <h6>Eng. Mohammed Ahmed</h6>
+                            <p>Director of Fullstack Developer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+</section>
+
+<!-- ---------------------------------------------------------------------------------------------------- -->
+ <section class="pb-5">
+    <div class="container mt-4 mb-4">
+        <h2 class="news-title text-center mb-4"style="background: linear-gradient(180deg,white, #b7e9a4,#154902);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;">HEALTHY FOOD NEWS</h2>
+        <div class="row">
+            <!-- النص -->
+            <!-- كارت 2 -->
+<div class="container mt-4 mb-4"class="podc">
+    <div class="row">
+        <div class="col-md-12">
+            <div class="content-box podcast-card p-4 position-relative w-100">
+                <div class="image-container col-md-4">
+                    <img src="images/9bb64f4a-24a4-4462-bfc8-6f95ceaf9f44.jpg" class="styled-image w-100" alt="Podcast Image">
+                </div>
+                <div class="col-md-5">
+                    <h4 class="podcast-title" style="font-size:30px;padding-bottom:10px;">Podcast Title</h4>
+                    <p class="date"><i class="bi bi-calendar"></i> Mon, May 25th 2020</p>
+                    <div class="line-under th"></div>
+                    <p class="description" style="padding-top:20px;">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi, 
+                        fugiat asperiores inventore beatae accusamus odit minima enim, 
+                        commodiquea, doloribus eius!
+                    </p>
+                    <div class="buttons" style="margin-top:80px;">
+                        <button class="btn btn-secondary"><i class="bi bi-mic"></i> Podcast</button>
+                        <button class="btn btn-secondary"><i class="bi bi-clock"></i> 65 mins.</button>
+                        <button class="btn btn-secondary btno3"><i class="bi bi-play-circle"></i> Play Episode</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+    </div>
+    <!-- ================================ -->
+    <div class="container mb-4">
+        <!-- كارت 1 -->
+<div class="card5 p-4">
+    <div class="row align-items-center">
+        <div class="col-md-4 img-container2">
+            <img src="images/19283698-164d-42bc-ab31-7d62a218e1c7.jpg" class="img-fluid rounded-start styled-image3 w-100" alt="...">
+        </div>
+        <div class="col-md-8">
+            <h4 class="podcast-title" style="font-size:30px;padding-bottom:10px;">Podcast Title</h4>
+            <p class="date"><i class="bi bi-calendar"></i> Mon, May 25th 2020</p>
+            <div class="line-under t"></div>
+            <p class="description" style="padding-top:20px;">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi, 
+                fugiat asperiores inventore beatae accusamus odit minima enim, 
+                commodiquea, doloribus eius!
+            </p>
+            <div class="buttons mt-4">
+                <button class="btn btn-secondary"><i class="bi bi-mic"></i> Podcast</button>
+                <button class="btn btn-secondary"><i class="bi bi-clock"></i> 65 mins.</button>
+                <button class="btn btn-secondary btno2"><i class="bi bi-play-circle"></i> Play Episode</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- كارت 2 -->
+<div class="container mt-4 mb-4">
+    <div class="row">
+        <div class="col-md-12">
+            <div class="content-box podcast-card p-4 position-relative w-100">
+                <div class="image-container col-md-4">
+                    <img src="images/9bb64f4a-24a4-4462-bfc8-6f95ceaf9f44.jpg" class="styled-image w-100" alt="Podcast Image">
+                </div>
+                <div class="col-md-5">
+                    <h4 class="podcast-title" style="font-size:30px;padding-bottom:10px;">Podcast Title</h4>
+                    <p class="date"><i class="bi bi-calendar"></i> Mon, May 25th 2020</p>
+                    <div class="line-under th"></div>
+                    <p class="description" style="padding-top:20px;">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi, 
+                        fugiat asperiores inventore beatae accusamus odit minima enim, 
+                        commodiquea, doloribus eius!
+                    </p>
+                    <div class="buttons" style="margin-top:80px;">
+                        <button class="btn btn-secondary"><i class="bi bi-mic"></i> Podcast</button>
+                        <button class="btn btn-secondary"><i class="bi bi-clock"></i> 65 mins.</button>
+                        <button class="btn btn-secondary btno3"><i class="bi bi-play-circle"></i> Play Episode</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <!-- --------------------------------------------------------------------- -->
+    <div class="container mb-4">
+        <div class="card5 p-4">
+            <div class="row align-items-center">
+                <div class="col-md-4 img-container2">
+                    <img src="images/19283698-164d-42bc-ab31-7d62a218e1c7.jpg" class="img-fluid rounded-start styled-image3" alt="...">
+                </div>
+                <div class="col-md-8">
+                    <h4 class="podcast-title"style="font-size:30px;padding-bottom:10px;">Podcast Title</h4>
+                    <p class="date"><i class="bi bi-calendar"></i> Mon, May 25th 2020</p>
+                    <div class="line-under f"></div>
+                    <p class="description"style="padding-top:20px;">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi, 
+                        fugiat asperiores inventore beatae accusamus odit minima enim, 
+                        commodiquea, doloribus eius!
+                    </p>
+                    <div class="buttons mt-4">
+                        <button class="btn btn-secondary"><i class="bi bi-mic"></i> Podcast</button>
+                        <button class="btn btn-secondary"><i class="bi bi-clock"></i> 65 mins.</button>
+                        <button class="btn btn-secondary btno4"><i class="bi bi-play-circle"></i> Play Episode</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+ </section>
+ <!-- --------------------------------------------icons -->
+ <section style="height:60vh;"class='joinus-sec'>
+    <h2 class="joinus-title text-center mb-4 h1"style="background: linear-gradient(180deg,white, #b7e9a5,#554910);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;padding-bottom:30px;">Join Us</h2>
+    <div class="container mt-4">
+        <div class="row justify-content-center">
+            <!-- Twitter -->
+            <div class="col-md-3 col-sm-6 mb-3">
+                <div class="social-box text-center">
+                    <p class="text-success h4">Subscribe Now</p>
+                    <img src="images/x-twitter-apps-logo-new-twitter-logo-x-twitter-x-logo-x-letter-logo-icon-vector-illustration_570092-1081.jpg" class="social-icon d-block mx-auto" alt="Twitter">
+                    <p><a href="#" class="text-decoration-none text-success h4">Go to link</a></p>
+                </div>
+            </div>
+            <!-- WhatsApp -->
+            <div class="col-md-3 col-sm-6 mb-3">
+                <div class="social-box text-center">
+                    <p class="text-success h4">Follow</p>
+                    <img src="images/whatsapp-icon-design_23-2147900929.jpg" class="social-icon d-block mx-auto" alt="WhatsApp">
+                    <p><a href="#" class="text-decoration-none text-success h4">Go to link</a></p>
+                </div>
+            </div>
+            <!-- LinkedIn -->
+            <div class="col-md-3 col-sm-6 mb-3">
+                <div class="social-box text-center">
+                    <p class="text-success h4">Like the page</p>
+                    <img src="images/linkedin-logo-square-round-background_469489-1311.jpg" class="social-icon d-block mx-auto" alt="LinkedIn">
+                    <p><a href="#" class="text-decoration-none text-success h4">Go to link</a></p>
+                </div>
+            </div>
+            <!-- Instagram -->
+            <div class="col-md-3 col-sm-6 mb-3">
+                <div class="social-box text-center">
+                    <p class="text-success h4">Watch Videos</p>
+                    <img src="images/instagram-icon_1057-2227.jpg" class="social-icon d-block mx-auto" alt="Instagram">
+                    <p><a href="#" class="text-decoration-none text-success h4">Go to link</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- --------------------------------------------------------------------------------------------footer -->
+<footer class="footer-section">
+    <div class="container">
+        <div class="row text-center">
+            <!-- Good Company -->
+            <div class="col-md-4">
+                <div class="footer-box">
+                    <hr>
+                    <div class="d-flex align-items-center justify-content-center">
+                        <img src="images/f992fdab-2957-465a-b937-d204fedc9afe.jpg" class="footer-icon me-2" alt="Company Logo">
+                        <h5 class="footer-title">Good Company</h5>
+                    </div>
+                    <hr>
+                    <p>Tel: 000-000-000</p>
+                    <p>Address: EGYPT</p>
+                    <p>Fax: 000-000-000</p>
+                </div>
+            </div>
+
+            <!-- Important Links -->
+            <div class="col-md-4">
+                <div class="footer-box">
+                    <hr>
+                    <div class="d-flex align-items-center justify-content-center">
+                        <img src="images/f992fdab-2957-465a-b937-d204fedc9afe.jpg" class="footer-icon me-2" alt="Important Links">
+                        <h5 class="footer-title">Important Links</h5>
+                    </div>
+                    <hr>
+                    <p><a href="#" class="important-link">Visit Us</a></p>
+                    <p><a href="#" class="important-link">Take a look</a></p>
+                    <p><a href="#" class="important-link">Your health is more important</a></p>
+                </div>
+            </div>
+
+            <!-- Vision -->
+            <div class="col-md-4">
+                <div class="footer-box">
+                    <hr>
+                    <div class="d-flex align-items-center justify-content-center">
+                        <img src="images/f992fdab-2957-465a-b937-d204fedc9afe.jpg" class="footer-icon me-2" alt="Vision">
+                        <h5 class="footer-title">Vision</h5>
+                    </div>
+                    <hr>
+                    <p>Services for all</p>
+                    <p>Provide best services</p>
+                    <p>You will be better than before</p>
+                </div>
+            </div>
+        </div>
+
+        <hr>
+
+        <!-- Copyright Text -->
+        <div class="text-center mt-4">
+            <p class="copyright-text">COPYRIGHT © 2020 SHIMAAHUSSIEN EL SAID, GOOD COMPANY. ALL RIGHTS RESERVED.</p>
+        </div>
+
+        <hr>
+    </div>
+</footer>
+<!-- إضافة مكتبات Bootstrap 5 -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+ <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
